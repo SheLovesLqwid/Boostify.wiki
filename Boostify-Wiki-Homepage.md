@@ -24,9 +24,12 @@ Whether you're a **casual user** wanting smoother performance or a **power user*
 ## 📚 Wiki Contents
 - [⚡ Getting Started](Getting-Started) – installation, setup, and first launch  
 - [✨ Features](Features) – detailed breakdown of Free, Pro, and Pro+ tiers  
+- [🏗️ Architecture & Feature Overview](Architecture-and-Feature-Overview) – app structure, core components & modules  
+- [🛤️ Roadmap & Future Enhancements](Roadmap-and-Future-Enhancements) – planned features & development phases  
 - [🔧 Troubleshooting](Troubleshooting) – common issues & solutions  
 - [🤝 Contributing](Contributing) – how to help develop Boostify  
 - [📝 License](License) – MIT License details  
+
 
 ---
 
