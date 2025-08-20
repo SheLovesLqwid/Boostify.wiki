@@ -1,5 +1,7 @@
 # 🖥️ Welcome to Boostify Wiki
 
+
+# THIS IS NOT FINISHED AT ALL WILL FINISH LATER
 Boostify Logo coming soon
 *A modern Windows PC optimization & tweaking tool.*
 
