@@ -1,36 +1,36 @@
 
 # ⚡ Getting Started with Boostify
 
-Welcome to the **Boostify Getting Started Guide**! This page is designed to help you **install, set up, and fully utilize Boostify**, whether you’re a casual user or a power user aiming for maximum PC performance.
+Welcome to the **Boostify Getting Started Guide**! This page will help you **install, set up, and run Boostify** for the first time, so you can immediately begin optimizing your Windows PC.
 
 ---
 
 ## 1️⃣ System Requirements
-Before installing Boostify, ensure your PC meets these requirements:
+Before installing Boostify, make sure your system meets the following:
 
 - **Operating System:** Windows 10 / 11 (64-bit)  
 - **RAM:** 4GB minimum (8GB recommended)  
 - **Disk Space:** At least 200MB free  
-- **.NET Version:** .NET 7.0 or later  
-- **Privileges:** Administrator account (required for full functionality)  
-- **Internet Connection:** Recommended for updates and cloud features  
+- **.NET Version:** 7.0 or later  
+- **Privileges:** Administrator account required for full functionality  
+- **Internet Connection:** Recommended for updates and online features  
 
-> ⚠️ Note: Running Boostify without admin privileges may limit access to advanced system features.
+> ⚠️ Note: Running Boostify without admin privileges may limit some system-level optimizations.
 
 ---
 
 ## 2️⃣ Download & Installation
-Follow these steps carefully to get Boostify installed and running:
+Follow these steps to get Boostify up and running:
 
 ### 2.1 Clone the Repository
-You can either clone the GitHub repository or download it as a ZIP:
+You can either clone the repository or download a ZIP:
 
 ```bash
-git clone https://github.com/yourusername/Boostify.git
+git clone https://github.com/SheLovesLqwid/Boostify.git
 ````
 
 * **Option 1:** Clone via Git (recommended for contributors)
-* **Option 2:** Download ZIP → Extract to a local folder
+* **Option 2:** Download ZIP → Extract to a folder on your PC
 
 ---
 
@@ -38,130 +38,83 @@ git clone https://github.com/yourusername/Boostify.git
 
 * Open **Boostify.sln** in **Visual Studio 2022**
 * Ensure the **.NET desktop development workload** is installed
-* For VS Code users, ensure you have **C# extensions** and **WPF support** installed
+* For **VS Code** users, ensure C# and WPF extensions are installed
 
 ---
 
 ### 2.3 Build the Solution
 
-* Press **Ctrl+Shift+B** or select **Build → Build Solution**
-* Verify that there are **no build errors** in the Output panel
-* Fix any missing dependencies by installing required NuGet packages 
-*if there are any build errors make an issue in the repo by going [here]()*
+* Press **Ctrl+Shift+B** or go to **Build → Build Solution**
+* Check the **Output panel** for any build errors
+* Install missing dependencies using **NuGet Package Manager** if needed
 
 ---
 
 ### 2.4 Run Boostify
 
 * Press **F5** (Debug) or **Ctrl+F5** (Run without debugging)
-* The Boostify main dashboard will launch
-
-> Tip: Pin Boostify to your Taskbar or Start menu for quick access.
+* The Boostify main dashboard will appear
+* Optional: Pin Boostify to **Start Menu** or **Taskbar** for easy access
 
 ---
 
 ## 3️⃣ First Launch Walkthrough
 
-After launching Boostify for the first time:
+After launching Boostify:
 
 1. **Select Tier**
 
-   * Free → Essential tweaks and basic cleanup
-   * Pro → Advanced optimization features
-   * Pro+ → AI-driven and BIOS-level features
+   * Free, Pro, or Pro+ (Pro+ may be in beta)
 
-2. **Perform Initial Scan**
+2. **Perform Initial System Scan**
 
    * Click **Scan** on the dashboard
-   * Boostify will analyze your system for performance bottlenecks, privacy issues, startup programs, and driver updates
+   * Boostify analyzes performance, startup programs, privacy, and drivers
 
 3. **Review Recommendations**
 
-   * Boostify provides suggested optimizations based on your system scan
-   * You can **select all** or manually pick which tweaks to apply
+   * Boostify suggests optimizations based on your system profile
+   * You can **select all** or manually pick tweaks
 
 4. **Apply Optimizations**
 
    * Click **Apply**
-   * Some changes may require **restart** or **admin approval**
+   * Some changes may require a **system restart**
 
-5. **Customize Settings**
+5. **Customize Basic Settings**
 
-   * Switch between **Light/Dark theme**
+   * Switch **Light/Dark theme**
    * Set **scheduled scans** (Pro/Pro+)
-   * Create **custom profiles** for specific use cases (e.g., gaming, work, development)
+   * Create **custom profiles** if desired
 
 ---
 
-## 4️⃣ Feature Overview
+## 4️⃣ Tips for New Users
 
-Boostify tiers come with a variety of tools:
-
-### Free Tier
-
-* Basic system cleanup
-* Temporary file removal
-* Startup program management
-* System information overview
-* Basic privacy settings
-* Light/Dark UI themes
-
-### Pro Tier (Free +)
-
-* Advanced system cleanup and registry optimization
-* Service management
-* Game optimization presets
-* Network optimization tools
-* Power management utilities
-* Driver updates and management
-* Scheduled optimizations and custom profiles
-
-### Pro+ Tier (Pro +)
-
-* AI-driven optimization using machine learning
-* BIOS-level tweaks for hardware performance
-* CPU/GPU overclocking
-* Remote management of multiple PCs
-* Advanced reporting & diagnostics
-* Custom scripting (PowerShell, Batch)
-* Priority support and beta access
+* Always **backup important files** before performing optimizations
+* Run **Boostify as Administrator** to ensure full access
+* Use **scheduled scans** to maintain peak performance
+* Consult the **Troubleshooting** page if any issues occur
 
 ---
 
-## 5️⃣ Step-by-Step First Optimization
+## 5️⃣ Next Steps
 
-Here’s a suggested workflow for your first Boostify session:
+After completing your first setup:
 
-1. Launch Boostify as **Administrator**
-2. Select your tier (start with Free for beginners)
-3. Click **Scan System**
-4. Review suggested optimizations carefully
-5. Apply recommended tweaks
-6. Restart your computer if prompted
-7. Check system performance improvements (CPU, RAM, boot time)
-8. Gradually explore **Pro/Pro+ features**
+* Explore the [Features]() page for a detailed breakdown of tools
+* Learn about Boostify’s internal [Architecture & Modules]()
+* Check the [Troubleshooting]() page for common issues and fixes
 
 ---
 
-## 6️⃣ Tips for Optimal Use
+## 6️⃣ Support & Contact
 
-* Always **backup important files** before applying deep optimizations
-* Use **scheduled scans** weekly to maintain performance
-* Monitor system changes with **detailed reports** (Pro+)
-* Customize **optimization profiles** for different scenarios
-* Consult the **Troubleshooting** page for any errors or warnings
-
----
-
-## 8️⃣ Support & Contact
-
-* Open an [Issue](https://github.com/yourusername/Boostify/issues) for bugs, feedback, or feature requests
-* Check existing issues to avoid duplicates
-* Join community discussions in the **Boostify GitHub Discussions** tab
+* Open an [Issue](https://github.com/SheLoveLqwid/Boostify/issues) for bugs, feedback, or feature requests
+* Join community discussions in the **GitHub Discussions** tab
 * Follow the repo for updates on **new features, beta releases, and patches**
 
 ---
 
-💡 **Disclaimer:** Boostify is a **Windows optimization tool** not affiliated with Microsoft or any third-party company. Use at your own risk. Always backup your data before applying changes.
-
+💡 **Disclaimer:** Boostify is a Windows optimization tool **not affiliated with Microsoft or any third-party company**. Use at your own risk. Always backup your data before applying changes.
 
