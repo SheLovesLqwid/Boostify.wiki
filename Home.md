@@ -22,8 +22,7 @@ Whether you're a **casual user** wanting smoother performance or a **power user*
 ---
 
 ## 📚 Wiki Contents
-- [⚡ Getting Started](Getting-Started) – installation, setup, and first launch  
-- [✨ Features](Features) – detailed breakdown of Free, Pro, and Pro+ tiers  
+- [⚡ Getting Started](Getting-Started) – installation, setup, and first launch   
 - [🏗️ Architecture & Feature Overview](Architecture-and-Feature-Overview) – app structure, core components & modules  
 - [🛤️ Roadmap & Future Enhancements](Roadmap-and-Future-Enhancements) – planned features & development phases  
 - [🔧 Troubleshooting](Troubleshooting) – common issues & solutions  
